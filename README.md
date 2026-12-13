@@ -18,7 +18,6 @@
     </a>
     <img src="https://img.shields.io/badge/Minecraft-1.7.10-green?style=for-the-badge" alt="Minecraft 1.7.10">
     <img src="https://img.shields.io/badge/Forge-10.13.4.1614-orange?style=for-the-badge" alt="Forge">
-    <img src="https://img.shields.io/badge/GTNHLib-required-red?style=for-the-badge" alt="GTNHLib">
   </p>
 </div>
 
