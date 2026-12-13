@@ -32,10 +32,7 @@
 - [🧪 Storage Kinds](#-storage-kinds)
 - [🔌 Mod Integration](#-mod-integration)
 - [🧩 Configuration](#-configuration)
-- [🌍 Localization](#-localization)
-- [📥 Installation](#-installation)
 - [🧱 Dependency Requirements](#-dependency-requirements)
-- [🛠️ Building](#-building)
 - [📜 Credits & Attributions](#-credits--attributions)
 
 <hr>
@@ -269,56 +266,11 @@ Categories:
 
 <hr>
 
-## 🌍 Localization
-
-The mod ships with:
-
-* `en_US` — English
-* `zh_CN` — Simplified Chinese
-
-Both files cover block names, item names, tooltips, upgrade descriptions, Waila text, and every
-configuration entry.
-More Functional Storage's names and configuration tooltips are translated into Simplified
-Chinese. Both language files use matching categories and key order. Stored contents, filters,
-and installed upgrades have item previews in tooltips through GTNHLib's tooltip API.
-
-<hr>
-
-## 📥 Installation
-
-1. Install **Minecraft 1.7.10** with **Forge 10.13.4.1614**.
-2. Install **GTNHLib 0.11.58 or newer** — it is a hard requirement.
-3. Drop the Functional Storage Classic jar into your `mods` folder.
-4. Optional: install Applied Energistics 2, Waila, and Thaumcraft for their integrations.
-
-<hr>
-
 ## 🧱 Dependency Requirements
 
 ### Runtime
 
-* **Minecraft**: `1.7.10`
-* **Forge**: `10.13.4.1614`
 * **GTNHLib**: `0.11.58` or newer, required
-
-Optional integrations activate automatically when the relevant mod is present.
-
-### Development
-
-* **Java**: JDK `25` (the build downgrades bytecode to Java 8)
-* **Gradle wrapper**: use the included `gradlew` / `gradlew.bat`
-
-<hr>
-
-## 🛠️ Building
-
-```bash
-# Windows
-gradlew.bat clean build -x test
-
-# Linux / macOS
-./gradlew clean build -x test
-```
 
 <hr>
 
@@ -337,35 +289,6 @@ references come from the following projects.
 | **More Functional Storage Upgrade** | [WitherRedstone](https://github.com/WitherRedstone) / ChinaEX123 | [、More-Functional-Storage-Upgrade](https://github.com/WitherRedstone/More-Functional-Storage-Upgrade) | [MIT code; CC BY 4.0 assets](https://github.com/WitherRedstone/More-Functional-Storage-Upgrade/blob/main/LICENSE.md) | Resource generators, capacity upgrades, and adapted textures |
 | **FunctionalChemical** | [GlodBlock](https://github.com/GlodBlock) and contributors | [FunctionalChemical](https://github.com/GlodBlock/FunctionalChemical) | [LGPL-3.0](https://github.com/GlodBlock/FunctionalChemical/blob/1.21.1/LICENSE.txt) | The Mekanism chemical integration served as a design reference for Thaumcraft essentia drawers. |
 | **Adaptive Functional Storage** | [TheBarracksRat](https://github.com/thebarracksrat) | [Adaptive-Functional-Storage](https://github.com/thebarracksrat/Adaptive-Functional-Storage) | [GPL-3.0-only](https://github.com/thebarracksrat/Adaptive-Functional-Storage/blob/main/LICENSE) and [third-party notices](https://github.com/thebarracksrat/Adaptive-Functional-Storage/blob/main/THIRD_PARTY_NOTICES.md) | Adapted the Matrix, automatic drawer layouts, storage and crafting grids, deposit ports, and textures for Minecraft 1.7.10. |
-
-### Menus and previews
-
-Drawer menus use the drawer front texture and vanilla inventory slot textures. Upgrade headings appear only when the corresponding slots exist. Upgrade menus provide direct drawer-slot selection, nine ghost filters, direction controls, tool/speed attachments, and return navigation. Armory cabinets retain a vanilla search field and use NEI's search syntax and registered search providers when NEI is installed, including NeverEnoughCharacters-Rework's pinyin support. Without NEI, they match localized tooltip text and item IDs. Priority is synchronized by the server and orders controller routing. Saved-content tooltips use compact item previews with overlaid amounts.
-
-In drawer menus, left-click deposits the entire cursor stack or takes one normal stack. Right-click deposits one item or takes half of a normal stack, rounded up. Shift-click first merges into matching storage slots. Fluid containers and Thaumcraft phials can deposit and extract through the corresponding menu slots. Amounts use GTNHLib formatting, and fluid units follow its global L/mB setting (1,000 units per bucket). Linking and configuration feedback appears above the hotbar. Block contents default to a uniformly scaled 3D display; the client configuration also provides a flat display.
-
-The seven framed compacting, fluid and controller variants use the modern upstream model parts and retain their chosen materials across placement, rotation and saves. Ender frequencies share lock and void policies; storage upgrades cannot be newly installed in Ender drawers.
-
-### Recipe adaptations
-
-Crafting patterns and output counts follow modern Functional Storage and More Functional Storage. Converting an ordinary drawer to a framed drawer retains its stored contents and upgrades; recipes that consume a drawer reject filled or configured drawers. Netherite recipes use nether stars, dripping uses netherrack, and this mod's framed recipes use iron ingots when no iron nuggets are available. Copper uses the modpack's ore dictionary materials. Modern wood species absent from 1.7.10 are omitted.
-
-### Notes on Thaumcraft
-
-This mod compiles against the **Thaumcraft 4 API** but does **not** redistribute any Thaumcraft
-code or assets. Essentia storage is implemented against the public `thaumcraft.api.aspects`
-interfaces only. Thaumcraft itself must be obtained separately by the user, and all rights to it
-remain with its author.
-
-All integrations are optional. Without Thaumcraft, essentia drawers are not registered; their missing block and item mappings are ignored when opening an existing world. Removing Thaumcraft therefore removes those drawers from that world. Item and fluid drawers and controllers remain available.
-
-### Notes on FunctionalChemical
-
-The third-party storage integration pattern in this mod was informed by studying how
-**FunctionalChemical** integrates an external chemical system into Functional Storage. No
-FunctionalChemical code or assets are included; only the general approach of exposing a foreign
-storage kind through the same drawer machinery was adopted, and that approach was re-expressed
-for Thaumcraft essentia specifically.
 
 ---
 
