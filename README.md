@@ -1,4 +1,6 @@
 <div align="center">
+  <img src="./src/main/resources/assets/functionalstorage/logo.png" width="225" alt="Functional Storage Classic Logo">
+
   <h1>Functional Storage Classic</h1>
   <h2><em>Drawers, done properly, on 1.7.10</em></h2>
 
