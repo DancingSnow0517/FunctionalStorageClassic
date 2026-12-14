@@ -451,8 +451,7 @@ public abstract class DrawerBlock extends BlockContainer implements IBlockModelP
     }
 
     public static boolean isDrawer(@Nullable ItemStack stack) {
-        return stack != null && stack.getItem() instanceof ItemBlock item
-            && item.field_150939_a instanceof DrawerBlock;
+        return stack != null && stack.getItem() instanceof ItemBlock item && item.field_150939_a instanceof DrawerBlock;
     }
 
     public static boolean hasStoredContents(@Nullable ItemStack stack) {
